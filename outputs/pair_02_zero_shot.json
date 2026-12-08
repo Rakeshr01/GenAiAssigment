@@ -1,0 +1,7 @@
+{
+  "pair_id": "pair_02",
+  "strategy": "zero_shot",
+  "conflicting_claim": "Whether high renewable deployment can make India’s power system reliable while reducing reliance on fossil fuels.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "The 2050 study models a pathway to a fully renewable Indian power system and finds it can provide reliable electricity at lower cost under its assumptions. The 2030 study finds that high wind and solar targets would still avoid few new fossil-fuel plants because renewable generation does not always meet peak demand. These findings differ in time horizon and scenario scope, so they do not directly contradict each other."
+}

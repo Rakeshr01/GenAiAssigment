@@ -1,0 +1,7 @@
+pair_id,strategy,conflict_type_correct,claim_correct,explanation_score,notes
+pair_01,zero_shot,no,yes,4,Identifies the main finding but calls a significance/effect-size difference a direct contradiction despite similar estimated direction.
+pair_01,evidence_comparison,yes,yes,5,Correctly distinguishes similar direction from differences in magnitude and statistical certainty.
+pair_02,zero_shot,no,yes,3,Recognizes fossil-capacity question but ignores the 2030 versus 2050 scope difference and overstates a contradiction.
+pair_02,evidence_comparison,yes,yes,5,Correctly explains different horizons and scenario assumptions.
+pair_03,zero_shot,no,no,3,Overgeneralizes across distinct competitors and benchmark setups, though it notices workload dependence.
+pair_03,evidence_comparison,yes,yes,5,Notes the different comparators and operations and avoids a direct-contradiction claim.

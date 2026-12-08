@@ -1,0 +1,21 @@
+{
+  "pair_id": "ramesh-pair3",
+  "domain": "computer science / web server performance (Node.js)",
+  "paper_a": {
+    "title": "Stack Wars: The Node Awakens",
+    "authors": "Kitzes S, Kaplan A",
+    "year": 2017,
+    "doi_or_url": "https://doi.org/10.5220/0006280702390249"
+  },
+  "paper_b": {
+    "title": "Performance Analysis and Comparison of Node.Js and Java Spring Boot in Implementation of Restful Applications",
+    "authors": "Shyam Mohan J S, Goswami K",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1002/spe.3418"
+  },
+  "conflicting_claim": "Whether Node.js is faster than alternative server stacks across web workloads and request types",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Sections 4.1\u20134.5 and Section 5 (Figs. 3\u201313): Node.js beats Apache/PHP on several homogeneous workloads, including string search, while the heterogeneous workload gives a more mixed comparison. The conclusion calls Node.js the clear winner in homogeneous workloads.",
+  "evidence_b": "Abstract, Results: Node.js has faster HTTP GET response times, but Spring Boot outperforms it on POST, PUT and DELETE at higher loads; both show substantial errors at 64,000 virtual users, with Spring handling errors better.",
+  "explanation": "Kitzes and Kaplan report Node.js outperforming Apache/PHP on several controlled workloads, while Mohan and Goswami find performance depends on request type and load when Node.js is compared with Spring Boot. The competitor stacks, workloads, benchmarking tools and load levels differ, so this is not a clean replication or head-to-head contradiction. It illustrates a scope-dependent result: the evidence does not support a universal ranking of Node.js performance."
+}

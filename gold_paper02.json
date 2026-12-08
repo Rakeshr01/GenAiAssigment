@@ -1,0 +1,21 @@
+{
+  "pair_id": "ramesh-pair2",
+  "domain": "energy systems / power sector modelling",
+  "paper_a": {
+    "title": "The role of renewables for rapid transitioning of the power sector across states in India",
+    "authors": "Gulagi A, Ram M, Bogdanov D, Sarin S, Mensah TNO, Breyer C",
+    "year": 2022,
+    "doi_or_url": "https://doi.org/10.1038/s41467-022-33048-8"
+  },
+  "paper_b": {
+    "title": "Least-cost targets and avoided fossil fuel capacity in India's pursuit of renewable energy",
+    "authors": "Deshmukh R, Phadke A, Callaway DS",
+    "year": 2021,
+    "doi_or_url": "https://doi.org/10.1073/pnas.2008128118"
+  },
+  "conflicting_claim": "Whether high renewable deployment makes a reliable Indian power system cheaper than the fossil-dominated system and removes the need for fossil generation capacity",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Abstract and Results, Fig. 7: the state-resolved transition model projects a technically reliable 100% renewables-based Indian power system by 2050 with zero power-sector GHG emissions and lower system cost than the current coal-dominated system (under the study's assumptions).",
+  "evidence_b": "Significance and Abstract; Results, Fig. 3: for the 2030 grid, even high wind/solar targets avoid very few new fossil plants because renewable output poorly coincides with peak demand; 600 GW chiefly reduces fossil plant utilization. Battery storage avoids new fossil capacity only at low capital cost (about $150/kWh).",
+  "explanation": "These results are not a direct contradiction: Gulagi et al. model a state-connected transition through 2050 to a fully renewable system, while Deshmukh et al. optimize 2030 renewable targets and ask whether they defer new fossil capacity. The studies therefore disagree only if the broad claim 'renewables eliminate fossil needs' is applied to both horizons: Deshmukh et al. find 2030 renewables alone do not eliminate capacity needs, while Gulagi et al. find a 2050 all-renewables pathway feasible and lower-cost under their assumptions. This is principally a scope and time-horizon mismatch."
+}

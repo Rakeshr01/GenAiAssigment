@@ -1,0 +1,21 @@
+{
+  "pair_id": "rakesh-pair1",
+  "domain": "nutrition",
+  "paper_a": {
+    "title": "Dietary Intervention for Overweight and Obese Adults: Comparison of Low-Carbohydrate and Low-Fat Diets. A Meta-Analysis",
+    "authors": "Jonathan Sackner-Bernstein, David Kanter, Sanjay Kaul",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0139817"
+  },
+  "paper_b": {
+    "title": "Effect of Low-Fat vs Low-Carbohydrate Diet on 12-Month Weight Loss in Overweight Adults and the Association With Genotype Pattern or Insulin Secretion: The DIETFITS Randomized Clinical Trial",
+    "authors": "Christopher D. Gardner, PhD; John F. Trepanowski, PhD; Liana C. Del Gobbo, PhD; Michelle E. Hauser, MD; Joseph Rigdon, PhD;John P. A. Ioannidis, MD, DSc; Manisha Desai, PhD; Abby C. King, PhD",
+    "year": 2018,
+    "doi_or_url": "https://doi.org/10.1001/jama.2018.0245"
+  },
+  "conflicting_claim": "Whether low-carbohydrate diets lead to greater weight loss than low-fat diets in overweight and obese adults",
+  "conflict_type": "effect_size_disagreement",
+  "evidence_a": "Abstract, Data Synthesis and Conclusions: across 17 randomized trials (n=1,797), low-carbohydrate diets produced 2.0 kg greater weight reduction than low-fat diets (95% CI 0.9 to 3.1 kg greater; reported as \u0394=-2.0 kg, 95% CI -3.1 to -0.9).",
+  "evidence_b": "Abstract, Results: in DIETFITS (n=609), 12-month weight change was -5.3 kg for healthy low-fat and -6.0 kg for healthy low-carbohydrate; between-group difference 0.7 kg (95% CI -0.2 to 1.6), not statistically significant.",
+  "explanation": "The meta-analysis estimates a small statistically significant average weight-loss advantage for low-carbohydrate diets, whereas the later DIETFITS trial estimates a similarly small difference but its confidence interval includes no difference. The findings differ in statistical conclusion and magnitude, though the estimated direction is broadly compatible and the studies differ in evidence base and diet definitions."
+}

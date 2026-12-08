@@ -1,0 +1,7 @@
+{
+  "pair_id": "pair_02",
+  "strategy": "evidence_comparison",
+  "conflicting_claim": "Whether renewable deployment can remove the need for fossil-fuel capacity in India’s electricity system.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "The first paper examines a modeled transition to a fully renewable system by 2050, using solar, wind, hydropower, storage, and synthetic-fuel engines, and finds the pathway reliable and lower-cost under its assumptions. The second examines 2030 renewable targets and finds that even high wind and solar capacity would avoid few new fossil plants because of peak-demand and weather patterns. The studies use different horizons and scenarios; retaining some fossil capacity in 2030 does not rule out a fully renewable pathway by 2050."
+}

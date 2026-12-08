@@ -1,0 +1,7 @@
+{
+  "pair_id": "pair_01",
+  "strategy": "zero_shot",
+  "conflicting_claim": "Whether low-carbohydrate diets produce greater weight loss than low-fat diets in overweight and obese adults.",
+  "conflict_type": "contradictory_results",
+  "explanation": "The meta-analysis reports a statistically significant 2.0 kg greater weight reduction with low-carbohydrate diets. DIETFITS reports only a 0.7 kg between-group difference, with a confidence interval that includes no difference, and concludes the diets did not differ significantly. Thus the first paper supports a low-carbohydrate advantage while the second does not establish one."
+}

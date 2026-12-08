@@ -1,0 +1,7 @@
+{
+  "pair_id": "pair_01",
+  "strategy": "evidence_comparison",
+  "conflicting_claim": "The size and statistical certainty of any weight-loss advantage for low-carbohydrate diets over low-fat diets.",
+  "conflict_type": "effect_size_disagreement",
+  "explanation": "The meta-analysis pools 17 trials and estimates 2.0 kg greater weight loss with low-carbohydrate diets (95% CI 0.9 to 3.1 kg greater). DIETFITS finds a 0.7 kg between-group difference at 12 months (95% CI -0.2 to 1.6), which is not statistically significant. The direction is similar, but the estimated effect is smaller and less certain in DIETFITS; differences in trial populations, diet definitions, and the pooled evidence base limit a direct comparison."
+}

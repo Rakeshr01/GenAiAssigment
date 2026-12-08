@@ -1,0 +1,5 @@
+Abstract
+
+This research, for the individual states of India, explores the technical feasibility and economic viability of a renewable transition pathway for the power sector. Based on the assumptions of this study, we show that a renewables-based power system by 2050 is lower in cost than the current coal-dominated system, has zero greenhouse gas emissions and provides reliable electricity to around 1.7 billion people. Electricity generation will be based on solar PV, wind energy, and hydropower, while batteries and multi-fuel reciprocating internal combustion engines based on synthetic fuels provide the required flexibility to the power system.
+
+Source: Gulagi et al. (2022), https://doi.org/10.1038/s41467-022-33048-8
